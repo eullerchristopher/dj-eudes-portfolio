@@ -1,0 +1,8 @@
+Coloque aqui o arquivo da música do player com este nome exato:
+
+    baby-be-mine.mp3
+
+(Formato MP3. O nome e o artista exibidos no player ficam em js/script.js, em CONFIG.audioTitle.)
+
+Use um arquivo que você tenha direito de usar publicamente no site.
+Enquanto o arquivo não estiver aqui, o player toca uma prévia instrumental gerada no navegador.

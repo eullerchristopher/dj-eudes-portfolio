@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DJ EUDES</title>
+  <meta name="claude:search" content="Site portfólio do DJ Eudes, DJ de festas, casamentos, aniversários e eventos, com repertório de anos 80, pop nacional e internacional e flashback. Visual preto e futurista com neon roxo, azul e rosa, toque retrô, vídeos com modal, cards de eventos e formulário de orçamento pelo WhatsApp.">
+  <meta name="description" content="DJ Eudes: anos 80, pop nacional e internacional, flashback e os grandes sucessos para casamentos, aniversários, festas e eventos. Solicite seu orçamento.">
+  <meta name="theme-color" content="#050505">
+
+  <!-- Open Graph (edite a URL e a imagem quando o site estiver no ar) -->
+  <meta property="og:title" content="DJ EUDES · The Soundtrack of Your Best Moments">
+  <meta property="og:description" content="Os grandes sucessos. Momentos inesquecíveis. Casamentos, aniversários, festas e eventos.">
+  <meta property="og:image" content="assets/images/dj-eudes-retrato.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Unbounded (display), Space Grotesk (texto), JetBrains Mono (detalhes), Michroma (contornos), Monoton (toque retrô anos 80) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Michroma&family=Monoton&family=Space+Grotesk:wght@300;400;500;600&family=Unbounded:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/images/dj-eudes-retrato.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="is-loading">
+
+  <!-- =========================================================
+       PRELOADER
+  ========================================================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__eq">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="preloader__label">
+      <span>DJ EUDES</span>
+      <span class="preloader__count" id="preloaderCount">000</span>
+    </div>
+    <div class="preloader__bar"><i id="preloaderBar"></i></div>
+  </div>
+
+  <!-- Camadas visuais globais: granulação + luzes de fundo -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__orb ambient__orb--1"></span>
+    <span class="ambient__orb ambient__orb--2"></span>
+    <span class="ambient__orb ambient__orb--3"></span>
+  </div>
+
+  <!-- Cursor personalizado (apenas desktop) -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+  </div>
+
+  <!-- Barra de progresso de scroll -->
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
+
+  <!-- =========================================================
+       NAVEGAÇÃO
+  ========================================================== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__logo" aria-label="DJ Eudes: voltar ao início">
+      <span class="nav__logo-mark" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </span>
+      <span class="nav__logo-text">DJ<b>EUDES</b></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#about" data-index="01">Sobre</a>
+      <a href="#estilos" data-index="02">Estilos</a>
+      <a href="#eventos" data-index="03">Eventos</a>
+      <a href="#videos" data-index="04">Vídeos</a>
+    </nav>
+
+    <a href="#booking" class="nav__cta btn-mini magnetic">
+      <span class="live-dot"></span> Orçamento
+    </a>
+
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Menu mobile em tela cheia -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__bg"></div>
+    <nav class="mobile-menu__links" aria-label="Menu mobile">
+      <a href="#home"><small>00</small>Home</a>
+      <a href="#about"><small>01</small>Sobre</a>
+      <a href="#estilos"><small>02</small>Estilos</a>
+      <a href="#eventos"><small>03</small>Eventos</a>
+      <a href="#videos"><small>04</small>Vídeos</a>
+      <a href="#booking"><small>05</small>Orçamento</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="https://www.instagram.com/djeudes.oficial/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/5584991315374" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:eudesfaustino@gmail.com">E-mail</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- =========================================================
+         HERO
+    ========================================================== -->
+    <section class="hero" id="home" aria-label="Apresentação">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__sun" aria-hidden="true"></div>
+      <div class="hero__beams" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <!-- Nome gigante ao fundo (camada de profundidade) -->
+      <h1 class="hero__title" aria-label="DJ Eudes" data-depth="0.15">
+        <span class="hero__title-dj split">DJ</span>
+        <span class="hero__title-name split">EUDES</span>
+      </h1>
+
+      <!-- Fotografia principal com tratamento cinematográfico -->
+      <figure class="hero__photo" id="heroPhoto" data-depth="0.5">
+        <div class="hero__halo" aria-hidden="true"></div>
+        <div class="hero__ring" aria-hidden="true"></div>
+        <img src="assets/images/dj-eudes-retrato.jpg" alt="Retrato do DJ Eudes com fones de ouvido em fundo preto" width="864" height="1152" fetchpriority="high">
+        <div class="hero__scan" aria-hidden="true"></div>
+      </figure>
+
+      <!-- Nome translúcido à frente da foto (efeito sanduíche) -->
+      <div class="hero__title hero__title--outline" aria-hidden="true" data-depth="0.15">
+        <span class="hero__title-dj">DJ</span>
+        <span class="hero__title-name split">EUDES</span>
+      </div>
+
+      <!-- HUD: deixa claro o tipo de trabalho logo na primeira tela -->
+      <div class="hero__hud hero__hud--tl reveal-load" aria-hidden="true">
+        <span class="live-dot"></span> FESTAS · CASAMENTOS · EVENTOS
+      </div>
+      <div class="hero__hud hero__hud--tr reveal-load" aria-hidden="true">
+        80s · POP · FLASHBACK
+        <div class="mini-eq"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__tagline reveal-load">
+          <span>THE SOUNDTRACK</span>
+          <span class="text-gradient">OF YOUR BEST MOMENTS.</span>
+        </p>
+        <p class="hero__intro reveal-load">
+          <strong>Os grandes sucessos. Momentos inesquecíveis.</strong>
+          A música certa para casamentos, aniversários, festas e eventos, dos clássicos dos anos 80 aos hits de hoje.
+        </p>
+        <ul class="hero__chips reveal-load" aria-label="Tipos de evento">
+          <li>Casamentos</li>
+          <li>Aniversários</li>
+          <li>Festas</li>
+        </ul>
+        <div class="hero__actions reveal-load">
+          <a href="#about" class="btn btn--primary magnetic">
+            <span class="btn__text">Explore my world</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#booking" class="btn btn--ghost magnetic">
+            <span class="btn__text">Solicitar orçamento</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Onda sonora animada na base do hero -->
+      <svg class="hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path id="heroWave" d="M0 60 L1440 60" />
+      </svg>
+
+      <a href="#marquee" class="scroll-indicator" aria-label="Rolar para baixo">
+        <span class="scroll-indicator__mouse"><i></i></span>
+        <span class="scroll-indicator__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         MARQUEE
+    ========================================================== -->
+    <div class="marquee" id="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>OS GRANDES SUCESSOS</span><b>✦</b><span class="outline">MOMENTOS INESQUECÍVEIS</span><b>✦</b>
+        <span>ANOS 80</span><b>✦</b><span class="outline">POP NACIONAL &amp; INTERNACIONAL</span><b>✦</b>
+        <span>FLASHBACK</span><b>✦</b><span class="outline">A MÚSICA CERTA PARA CADA MOMENTO</span><b>✦</b>
+        <span>OS GRANDES SUCESSOS</span><b>✦</b><span class="outline">MOMENTOS INESQUECÍVEIS</span><b>✦</b>
+        <span>ANOS 80</span><b>✦</b><span class="outline">POP NACIONAL &amp; INTERNACIONAL</span><b>✦</b>
+        <span>FLASHBACK</span><b>✦</b><span class="outline">A MÚSICA CERTA PARA CADA MOMENTO</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         ABOUT
+    ========================================================== -->
+    <section class="section about" id="about">
+      <div class="section__head">
+        <span class="section__index reveal">01 / Sobre</span>
+        <h2 class="section__title reveal">
+          A trilha sonora <br><span class="text-outline">dos seus</span> <span class="text-gradient">momentos</span>
+        </h2>
+      </div>
+
+      <div class="about__layout">
+        <figure class="about__media reveal reveal--clip tilt" data-lightbox data-caption="DJ Eudes na cabine">
+          <img src="assets/images/dj-eudes-cabine-neon.jpg" alt="DJ Eudes na cabine com fones, luzes roxas e globo espelhado" width="864" height="1138">
+          <figcaption class="about__caption">
+            <span class="live-dot"></span> ON THE DECKS
+          </figcaption>
+          <span class="about__frame" aria-hidden="true"></span>
+        </figure>
+
+        <div class="about__text">
+          <p class="about__lead reveal">
+            Mais do que tocar músicas, DJ Eudes <em>transforma momentos especiais</em> em <strong class="text-gradient">experiências inesquecíveis.</strong>
+          </p>
+          <p class="about__body reveal">
+            Com um <strong>repertório versátil</strong> que passeia pelos grandes <mark>clássicos dos anos 80</mark>, <mark>pop nacional e internacional</mark> e sucessos de diferentes gerações, cria a <strong>trilha sonora perfeita</strong> para cada ocasião.
+          </p>
+          <p class="about__body reveal">
+            Seja em <strong>casamentos, aniversários, festas particulares</strong> ou eventos especiais, cada apresentação é pensada para <em>conectar pessoas através da música</em>, despertar emoções e manter a pista animada.
+          </p>
+
+          <ul class="tags reveal" aria-label="Destaques">
+            <li>Repertório sob medida</li>
+            <li>Todas as gerações</li>
+            <li>Pista animada</li>
+          </ul>
+
+          <!-- Contadores dinâmicos: altere data-count / data-suffix -->
+          <div class="stats reveal">
+            <div class="stat">
+              <span class="stat__num" data-count="80" data-suffix="s">0</span>
+              <span class="stat__label">Clássicos que marcaram</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="100" data-suffix="%">0</span>
+              <span class="stat__label">Sob medida</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="360" data-suffix="°">0</span>
+              <span class="stat__label">Experiência</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__vinyl" aria-hidden="true">
+          <div class="vinyl"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ESTILOS MUSICAIS
+         Cada .style-card: troque o ícone, o "selo" grande (data-mark)
+         e os textos. A cor de destaque vem de --c.
+    ========================================================== -->
+    <section class="section estilos" id="estilos">
+      <div class="estilos__sun" aria-hidden="true"></div>
+      <div class="section__head section__head--row">
+        <div>
+          <span class="section__index reveal">02 / Estilos</span>
+          <h2 class="section__title reveal">Hits de <span class="text-retro">todas</span> <span class="text-gradient">as gerações</span></h2>
+        </div>
+        <p class="section__desc reveal">Do flashback ao pop de hoje: um repertório que faz avós, pais e filhos dançarem juntos na mesma pista.</p>
+      </div>
+
+      <div class="styles-grid">
+        <article class="style-card reveal tilt" style="--c: #ff3ea5" data-mark="80s">
+          <div class="style-card__icon">
+            <!-- Fita cassete -->
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="11" width="38" height="26" rx="3"/><rect x="11" y="16" width="26" height="10" rx="5"/><circle cx="17" cy="21" r="2.5"/><circle cx="31" cy="21" r="2.5"/><path d="M13 37l3-6h16l3 6"/></svg>
+          </div>
+          <span class="style-card__era">Década de ouro</span>
+          <h3>Anos 80</h3>
+          <p>Os hinos que nunca saem de moda e levantam qualquer pista na primeira batida.</p>
+          <div class="style-card__eq mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="style-card reveal tilt" style="--c: #2de2ff" data-mark="POP">
+          <div class="style-card__icon">
+            <!-- Globo -->
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17c-5-5-7-11-7-17s2-12 7-17z"/></svg>
+          </div>
+          <span class="style-card__era">Mundo</span>
+          <h3>Pop Internacional</h3>
+          <p>Os maiores sucessos internacionais, dos clássicos aos lançamentos que todo mundo canta.</p>
+          <div class="style-card__eq mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="style-card reveal tilt" style="--c: #39ff88" data-mark="BR">
+          <div class="style-card__icon">
+            <!-- Microfone -->
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M12 22a12 12 0 0 0 24 0M24 34v8M17 42h14"/></svg>
+          </div>
+          <span class="style-card__era">Brasil</span>
+          <h3>Pop Nacional</h3>
+          <p>As músicas brasileiras que marcaram época e fazem a pista inteira cantar junto.</p>
+          <div class="style-card__eq mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="style-card reveal tilt" style="--c: #ffb547" data-mark="◀◀">
+          <div class="style-card__icon">
+            <!-- Rebobinar -->
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M23 12L7 24l16 12zM41 12L25 24l16 12z"/></svg>
+          </div>
+          <span class="style-card__era">Nostalgia</span>
+          <h3>Flashback</h3>
+          <p>Uma viagem no tempo pelas faixas que trazem de volta as melhores lembranças.</p>
+          <div class="style-card__eq mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="style-card reveal tilt" style="--c: #9b5cff" data-mark="LP">
+          <div class="style-card__icon">
+            <!-- Vinil -->
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="12" opacity=".5"/><circle cx="24" cy="24" r="4"/><circle cx="24" cy="24" r="1" class="fill"/></svg>
+          </div>
+          <span class="style-card__era">Atemporais</span>
+          <h3>Clássicos Inesquecíveis</h3>
+          <p>Canções eternas que atravessam décadas e emocionam qualquer geração.</p>
+          <div class="style-card__eq mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="style-card reveal tilt" style="--c: #ff6b4a" data-mark="HITS">
+          <div class="style-card__icon">
+            <!-- Estrela -->
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l5.5 11.6 12.5 1.6-9.2 8.7 2.3 12.4L24 34.3l-11.1 6 2.3-12.4L6 19.2l12.5-1.6z"/></svg>
+          </div>
+          <span class="style-card__era">Todas as épocas</span>
+          <h3>Hits que Marcaram Gerações</h3>
+          <p>Os sucessos de diferentes épocas, misturados na medida certa para o seu público.</p>
+          <div class="style-card__eq mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EVENTOS (tipos de evento + fotos)
+    ========================================================== -->
+    <section class="section experiences" id="eventos">
+      <div class="section__head section__head--row">
+        <div>
+          <span class="section__index reveal">03 / Eventos</span>
+          <h2 class="section__title reveal">Cada festa, <span class="text-gradient">uma história</span></h2>
+        </div>
+        <p class="section__desc reveal">O repertório é <strong>adaptado ao perfil do evento e do público</strong>: da cerimônia elegante à pista lotada no fim da noite.</p>
+      </div>
+
+      <div class="xp-grid">
+        <article class="xp-card xp-card--lg reveal tilt" data-lightbox data-caption="Pista animada">
+          <img src="assets/images/dj-eudes-club-luzes.jpg" alt="DJ Eudes tocando sob luzes coloridas em uma festa" loading="lazy" style="object-position: 50% 40%">
+          <div class="xp-card__overlay">
+            <span class="xp-card__tag">Festas &amp; Celebrações</span>
+            <h3 class="xp-card__title">Festas particulares</h3>
+            <p class="xp-card__place">Da recepção ao último hit da noite</p>
+          </div>
+          <span class="xp-card__num">01</span>
+        </article>
+
+        <article class="xp-card reveal tilt" data-lightbox data-caption="Setup para eventos">
+          <img src="assets/images/dj-eudes-setup-evento.jpg" alt="DJ Eudes ao lado da cabine com o logo dj eudes e estrutura de luz" loading="lazy" style="object-position: 40% 50%">
+          <div class="xp-card__overlay">
+            <span class="xp-card__tag">Social &amp; Corporativo</span>
+            <h3 class="xp-card__title">Eventos &amp; confraternizações</h3>
+            <p class="xp-card__place">Som e luz montados para o seu espaço</p>
+          </div>
+          <span class="xp-card__num">02</span>
+        </article>
+
+        <article class="xp-card reveal tilt" data-lightbox data-caption="Noite flashback">
+          <img src="assets/images/dj-eudes-cabine-neon.jpg" alt="DJ Eudes na cabine com globo espelhado" loading="lazy" style="object-position: 35% 25%">
+          <div class="xp-card__overlay">
+            <span class="xp-card__tag">Temáticas</span>
+            <h3 class="xp-card__title">Festas anos 80</h3>
+            <p class="xp-card__place">Globo espelhado, neon e flashback</p>
+          </div>
+          <span class="xp-card__num">03</span>
+        </article>
+      </div>
+
+      <!-- Lista de tipos de evento (estilo line-up de festival) -->
+      <ol class="lineup">
+        <li class="reveal"><span class="lineup__n">01</span><span class="lineup__name">Casamentos</span><span class="lineup__desc">Da entrada dos noivos à pista cheia</span></li>
+        <li class="reveal"><span class="lineup__n">02</span><span class="lineup__name">Aniversários</span><span class="lineup__desc">15 anos, 30, 50 e todas as idades</span></li>
+        <li class="reveal"><span class="lineup__n">03</span><span class="lineup__name">Festas particulares</span><span class="lineup__desc">Do intimista ao festão</span></li>
+        <li class="reveal"><span class="lineup__n">04</span><span class="lineup__name">Eventos corporativos</span><span class="lineup__desc">Profissional, no tom certo</span></li>
+        <li class="reveal"><span class="lineup__n">05</span><span class="lineup__name">Confraternizações</span><span class="lineup__desc">Fim de ano, equipes e amigos</span></li>
+        <li class="reveal"><span class="lineup__n">06</span><span class="lineup__name">Festas temáticas anos 80</span><span class="lineup__desc">Uma noite inteira de flashback</span></li>
+        <li class="reveal"><span class="lineup__n">07</span><span class="lineup__name">Eventos sociais</span><span class="lineup__desc">Comemorações em geral</span></li>
+      </ol>
+
+      <a href="#booking" class="xp-cta reveal tilt">
+        <span class="xp-cta__eyebrow"><span class="live-dot"></span> Agenda aberta para orçamentos</span>
+        <h3 class="xp-cta__title">Seu evento pode ser <span class="text-gradient">o próximo.</span></h3>
+        <span class="btn btn--ghost"><span class="btn__text">Solicitar orçamento</span>
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         VIDEOS / MOMENTS
+         Cada .video-card aceita:
+           data-video="assets/videos/arquivo.mp4"   (arquivo MP4 local)
+           data-embed="https://www.youtube.com/embed/ID"  (vídeo hospedado)
+         data-orientation="vertical" ou "horizontal"
+    ========================================================== -->
+    <section class="section videos" id="videos">
+      <div class="section__head section__head--row">
+        <div>
+          <span class="section__index reveal">04 / Momentos</span>
+          <h2 class="section__title reveal">Vídeos &amp; <span class="text-outline">Momentos</span></h2>
+        </div>
+        <p class="section__desc reveal">Toque ou clique para assistir. No computador, passe o mouse para uma prévia.</p>
+      </div>
+
+      <div class="video-grid">
+        <!-- Vídeo real do DJ Eudes (vertical) -->
+        <article class="video-card video-card--vertical video-card--feature reveal"
+                 data-video="assets/videos/dj-eudes-live-01.mp4"
+                 data-orientation="vertical"
+                 data-title="Na pista · 01"
+                 tabindex="0" role="button" aria-label="Reproduzir vídeo Na pista 01">
+          <div class="video-card__media">
+            <img src="assets/images/video-poster-01.jpg" alt="" loading="lazy">
+            <video class="video-card__preview" muted loop playsinline preload="none" data-src="assets/videos/dj-eudes-live-01.mp4"></video>
+          </div>
+          <div class="video-card__info">
+            <span class="video-card__meta"><span class="live-dot"></span> AO VIVO · 00:52</span>
+            <h3>Na pista · 01</h3>
+            <p>Ao vivo, com a pista animada</p>
+          </div>
+          <span class="play-btn" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+        </article>
+
+        <!-- ESPAÇO RESERVADO: preencha data-video ou data-embed e troque a imagem -->
+        <article class="video-card video-card--horizontal video-card--placeholder reveal"
+                 data-video=""
+                 data-orientation="horizontal"
+                 data-title="Casamento · em breve"
+                 tabindex="0" role="button" aria-label="Espaço para vídeo de casamento">
+          <div class="video-card__media">
+            <img src="" alt="" loading="lazy">
+          </div>
+          <div class="video-card__info">
+            <span class="video-card__meta">16:9 · EM BREVE</span>
+            <h3>Casamento</h3>
+          </div>
+          <span class="play-btn" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+        </article>
+
+        <!-- ESPAÇO RESERVADO -->
+        <article class="video-card video-card--horizontal video-card--placeholder reveal"
+                 data-video=""
+                 data-orientation="horizontal"
+                 data-title="Festa anos 80 · em breve"
+                 tabindex="0" role="button" aria-label="Espaço para vídeo de festa anos 80">
+          <div class="video-card__media">
+            <img src="" alt="" loading="lazy">
+          </div>
+          <div class="video-card__info">
+            <span class="video-card__meta">16:9 · EM BREVE</span>
+            <h3>Festa anos 80</h3>
+          </div>
+          <span class="play-btn" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+        </article>
+
+        <!-- ESPAÇO RESERVADO -->
+        <article class="video-card video-card--vertical video-card--placeholder reveal"
+                 data-video=""
+                 data-orientation="vertical"
+                 data-title="Aniversário · em breve"
+                 tabindex="0" role="button" aria-label="Espaço para vídeo vertical de aniversário">
+          <div class="video-card__media">
+            <img src="" alt="" loading="lazy">
+          </div>
+          <div class="video-card__info">
+            <span class="video-card__meta">9:16 · EM BREVE</span>
+            <h3>Aniversário</h3>
+          </div>
+          <span class="play-btn" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BOOKING / ORÇAMENTO
+    ========================================================== -->
+    <section class="section booking" id="booking">
+      <div class="booking__glow" aria-hidden="true"></div>
+
+      <div class="booking__layout">
+        <div class="booking__intro">
+          <span class="section__index reveal">05 / Orçamento</span>
+          <h2 class="booking__title reveal">
+            Seu evento merece uma <span class="text-gradient">trilha sonora especial.</span>
+          </h2>
+          <p class="booking__text reveal">
+            Leve a experiência musical do DJ Eudes para seu casamento, aniversário, festa ou evento. Entre em contato e vamos criar juntos um momento inesquecível.
+          </p>
+
+          <div class="booking__actions reveal">
+            <a href="#bookingForm" class="btn btn--primary magnetic" id="quoteBtn">
+              <span class="btn__text">Solicitar orçamento</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://wa.me/5584991315374?text=Ol%C3%A1%2C%20DJ%20Eudes!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20meu%20evento." class="btn btn--wa magnetic" target="_blank" rel="noopener">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg>
+              <span class="btn__text">Falar pelo WhatsApp</span>
+            </a>
+            <a href="https://www.instagram.com/djeudes.oficial/" class="btn btn--ghost magnetic" target="_blank" rel="noopener">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+              <span class="btn__text">Seguir no Instagram</span>
+            </a>
+          </div>
+
+          <!-- Contatos oficiais -->
+          <div class="contact-list reveal">
+            <a class="contact-item magnetic" href="https://wa.me/5584991315374" target="_blank" rel="noopener">
+              <span class="contact-item__icon contact-item__icon--wa">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1.2-.5-2.5-1.8-3-3l1-1-1-2z" class="fill"/></svg>
+              </span>
+              <span><small>WhatsApp / Telefone</small>+55 84 99131-5374</span>
+              <svg class="contact-item__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+            <a class="contact-item magnetic" href="https://www.instagram.com/djeudes.oficial/" target="_blank" rel="noopener">
+              <span class="contact-item__icon contact-item__icon--ig">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+              </span>
+              <span><small>Instagram</small>@djeudes.oficial</span>
+              <svg class="contact-item__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+            <a class="contact-item magnetic" href="mailto:eudesfaustino@gmail.com?subject=Or%C3%A7amento%20DJ%20Eudes">
+              <span class="contact-item__icon contact-item__icon--mail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </span>
+              <span><small>E-mail</small>eudesfaustino@gmail.com</span>
+              <svg class="contact-item__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Formulário: ao enviar, abre o WhatsApp do DJ com a mensagem pronta -->
+        <form class="booking-form glass reveal" id="bookingForm" novalidate>
+          <div class="booking-form__head">
+            <span>Solicitar orçamento</span>
+            <div class="mini-eq"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+
+          <div class="field">
+            <input type="text" id="fName" name="nome" placeholder=" " required autocomplete="name">
+            <label for="fName">Seu nome</label>
+          </div>
+          <div class="field">
+            <input type="tel" id="fPhone" name="telefone" placeholder=" " autocomplete="tel">
+            <label for="fPhone">WhatsApp / Telefone</label>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <select id="fType" name="tipo" required>
+                <option value="" disabled selected hidden></option>
+                <option>Casamento</option>
+                <option>Aniversário</option>
+                <option>Festa particular</option>
+                <option>Evento corporativo</option>
+                <option>Confraternização</option>
+                <option>Festa anos 80</option>
+                <option>Outro</option>
+              </select>
+              <label for="fType">Tipo de evento</label>
+            </div>
+            <div class="field">
+              <input type="date" id="fDate" name="data" placeholder=" ">
+              <label for="fDate" class="label--fixed">Data</label>
+            </div>
+          </div>
+          <div class="field">
+            <input type="text" id="fCity" name="cidade" placeholder=" " autocomplete="address-level2">
+            <label for="fCity">Cidade / Local</label>
+          </div>
+          <div class="field">
+            <textarea id="fMsg" name="mensagem" rows="4" placeholder=" " required></textarea>
+            <label for="fMsg">Conte sobre o evento (convidados, estilo, horário)</label>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full magnetic">
+            <span class="btn__text">Enviar pelo WhatsApp</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="footer__eq" aria-hidden="true" id="footerEq"></div>
+    <p class="footer__phrase reveal">A trilha sonora dos seus melhores momentos.</p>
+    <a href="#home" class="footer__logo reveal" aria-label="DJ Eudes: voltar ao topo">DJ EUDES</a>
+
+    <div class="footer__bottom">
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#about">Sobre</a>
+        <a href="#estilos">Estilos</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#booking">Orçamento</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/djeudes.oficial/" target="_blank" rel="noopener" aria-label="Instagram @djeudes.oficial">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+        </a>
+        <a href="https://wa.me/5584991315374" target="_blank" rel="noopener" aria-label="WhatsApp +55 84 99131-5374">
+          <svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.6z"/></svg>
+        </a>
+        <a href="mailto:eudesfaustino@gmail.com" aria-label="E-mail eudesfaustino@gmail.com">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+      </div>
+      <p class="footer__copy">© <span id="year"></span> DJ EUDES · Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PLAYER MUSICAL (começa desligado)
+       Para usar uma faixa real, defina CONFIG.audioSrc em js/script.js
+  ========================================================== -->
+  <div class="player glass" id="player">
+    <button class="player__btn" id="playerBtn" aria-label="Tocar prévia" aria-pressed="false">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="player__info">
+      <span class="player__label">Eudes Flashback</span>
+      <span class="player__track" id="playerTrack">Preview · Off</span>
+    </div>
+    <canvas class="player__viz" id="playerViz" width="120" height="32" aria-hidden="true"></canvas>
+  </div>
+
+  <!-- =========================================================
+       MODAL DE VÍDEO
+  ========================================================== -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Player de vídeo" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__inner">
+      <button class="modal__close" data-close aria-label="Fechar vídeo">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal__stage" id="modalStage"></div>
+      <p class="modal__title" id="modalTitle"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LIGHTBOX (fotos com data-lightbox abrem aqui)
+  ========================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de fotos" aria-hidden="true">
+    <div class="lightbox__backdrop" data-close></div>
+    <button class="lightbox__close" data-close aria-label="Fechar">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Foto anterior">
+      <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Próxima foto">
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <span class="lightbox__counter" id="lbCounter"></span>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
